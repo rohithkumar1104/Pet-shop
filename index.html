@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hearth &amp; Hound — Curated Pet Boutique &amp; Grooming Studio</title>
+  <meta name="description" content="Wholesome nutrition, gentle spa grooming, and crafted essentials for dogs and cats." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Preloader -->
+  <div id="preloader" class="preloader" aria-live="polite">
+    <div class="preloader-inner">
+      <div class="preloader-mark">
+        <svg viewBox="0 0 40 40" width="36" height="36" aria-hidden="true">
+          <circle cx="13" cy="12" r="3.2" fill="currentColor" />
+          <circle cx="27" cy="12" r="3.2" fill="currentColor" />
+          <circle cx="8" cy="20" r="3" fill="currentColor" />
+          <circle cx="32" cy="20" r="3" fill="currentColor" />
+          <path d="M20 18c-5.5 0-9.5 4.2-9.5 8.5 0 3.2 2.4 5.5 5.6 5.5 1.7 0 2.7-.7 3.9-.7s2.2.7 3.9.7c3.2 0 5.6-2.3 5.6-5.5 0-4.3-4-8.5-9.5-8.5z" fill="currentColor" />
+        </svg>
+      </div>
+      <p class="preloader-title">Hearth &amp; Hound</p>
+      <div class="preloader-bar-track">
+        <div id="preloader-bar" class="preloader-bar-fill"></div>
+      </div>
+      <p id="preloader-status" class="preloader-status">Loading experience… 0%</p>
+    </div>
+  </div>
+
+  <!-- Top Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a href="#top" class="brand">
+        <span class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 40 40" width="24" height="24">
+            <circle cx="13" cy="12" r="3.2" fill="currentColor" />
+            <circle cx="27" cy="12" r="3.2" fill="currentColor" />
+            <circle cx="8" cy="20" r="3" fill="currentColor" />
+            <circle cx="32" cy="20" r="3" fill="currentColor" />
+            <path d="M20 18c-5.5 0-9.5 4.2-9.5 8.5 0 3.2 2.4 5.5 5.6 5.5 1.7 0 2.7-.7 3.9-.7s2.2.7 3.9.7c3.2 0 5.6-2.3 5.6-5.5 0-4.3-4-8.5-9.5-8.5z" fill="currentColor" />
+          </svg>
+        </span>
+        <span class="brand-name">Hearth &amp; Hound</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary">
+        <a href="#story-stage">Story</a>
+        <a href="#shop">Boutique</a>
+        <a href="#grooming">Grooming</a>
+        <a href="#visit">Visit Us</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn-ghost" id="open-booking-btn">Book Grooming</button>
+        <button type="button" class="cart-trigger" id="cart-trigger" aria-label="Open shopping bag">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M6 7h12l1 13H5L6 7z" />
+            <path d="M9 7V5a3 3 0 0 1 6 0v2" />
+          </svg>
+          <span>Bag</span>
+          <span class="cart-badge" id="cart-badge">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Scroll-Driven Video Canvas Stage -->
+    <section id="story-stage" class="scroll-stage" aria-label="Interactive pet story">
+      <div class="scroll-sticky">
+        <canvas id="scroll-canvas" class="scroll-canvas"></canvas>
+        <div class="stage-scrim" aria-hidden="true"></div>
+
+        <!-- Beat 0: Hero Intro -->
+        <div class="story-beat beat-hero" data-start="0" data-end="0.20">
+          <span class="eyebrow">Curated Pet Boutique &amp; Spa</span>
+          <h1>Every tail deserves<br /><em>a little wonder.</em></h1>
+          <p class="beat-lead">
+            Small-batch nutrition, botanical grooming, and thoughtfully crafted goods
+            for the companions who make a house feel like home.
+          </p>
+          <div class="scroll-cue">
+            <span>Scroll to explore</span>
+            <span class="scroll-cue-line"></span>
+          </div>
+        </div>
+
+        <!-- Beat 1: Nutrition -->
+        <div class="story-beat beat-left" data-start="0.23" data-end="0.46">
+          <div class="beat-card">
+            <span class="beat-tag">01 · Wholesome Pantry</span>
+            <h2>Real ingredients, zero shortcuts.</h2>
+            <p>
+              Slow-baked kibble, freeze-dried raw toppers, and single-protein treats
+              sourced from family farms and formulated with veterinary nutritionists.
+            </p>
+            <a href="#shop" class="beat-link" data-filter-jump="nutrition">Explore Nutrition →</a>
+          </div>
+        </div>
+
+        <!-- Beat 2: Grooming -->
+        <div class="story-beat beat-right" data-start="0.50" data-end="0.73">
+          <div class="beat-card">
+            <span class="beat-tag">02 · Gentle Spa Studio</span>
+            <h2>Calm hands, glossy coats.</h2>
+            <p>
+              Warm chamomile &amp; oat soaks, low-decibel dryers, and unhurried one-on-one
+              appointments designed to keep anxious pups relaxed.
+            </p>
+            <a href="#grooming" class="beat-link">View Spa Menu →</a>
+          </div>
+        </div>
+
+        <!-- Beat 3: Gear & CTA -->
+        <div class="story-beat beat-center" data-start="0.77" data-end="0.98">
+          <div class="beat-card beat-card-wide">
+            <span class="beat-tag">03 · Crafted Play &amp; Rest</span>
+            <h2>Built for muddy paws &amp; sunny naps.</h2>
+            <p>
+              Full-grain bridle leather leashes, organic hemp rope toys, and washable linen beds.
+            </p>
+            <div class="beat-cta-row">
+              <a href="#shop" class="btn-primary">Shop the Collection</a>
+              <button type="button" class="btn-secondary" id="hero-book-btn">Book a Spa Session</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Scroll Progress HUD -->
+        <div class="stage-hud" aria-hidden="true">
+          <div class="hud-track">
+            <div id="hud-progress" class="hud-fill"></div>
+          </div>
+          <div class="hud-meta">
+            <span id="hud-chapter">Chapter 01 · Welcome</span>
+            <span id="hud-frame">001 / 240</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Boutique Highlights Strip -->
+    <section class="pillars-strip">
+      <div class="container pillars-grid">
+        <div class="pillar">
+          <strong>Vet-Approved Pantry</strong>
+          <span>Human-grade proteins &amp; organic botanicals</span>
+        </div>
+        <div class="pillar">
+          <strong>Stress-Free Grooming</strong>
+          <span>Cage-free suite &amp; hypoallergenic washes</span>
+        </div>
+        <div class="pillar">
+          <strong>Same-Day Local Delivery</strong>
+          <span>Free doorstep drop-off on orders over $45</span>
+        </div>
+        <div class="pillar">
+          <strong>30-Day Tail-Wag Guarantee</strong>
+          <span>Pickier eater? Free exchange, no questions</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Shop Section -->
+    <section id="shop" class="section shop-section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-eyebrow">The Boutique</span>
+            <h2 class="section-title">Curated favorites for daily rituals</h2>
+          </div>
+          <div class="filter-pills" role="tablist" aria-label="Product categories">
+            <button type="button" class="pill active" data-filter="all">All Goods</button>
+            <button type="button" class="pill" data-filter="nutrition">Nutrition</button>
+            <button type="button" class="pill" data-filter="treats">Treats</button>
+            <button type="button" class="pill" data-filter="gear">Toys &amp; Gear</button>
+            <button type="button" class="pill" data-filter="grooming">Care</button>
+          </div>
+        </div>
+
+        <div id="product-grid" class="product-grid"></div>
+      </div>
+    </section>
+
+    <!-- Grooming Studio Section -->
+    <section id="grooming" class="section grooming-section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-eyebrow">Spa &amp; Grooming</span>
+            <h2 class="section-title">Unhurried care, tailored to their coat</h2>
+          </div>
+          <p class="section-sub">
+            Every appointment includes a blueberry facial, paw-pad balm, and a quiet cuddle break.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="service-top">
+              <span class="service-duration">45 mins</span>
+              <h3>The Refresh Bath</h3>
+              <p class="service-price">From $48</p>
+            </div>
+            <ul class="service-list">
+              <li>Warm oat &amp; chamomile double cleanse</li>
+              <li>Fluff blow-dry &amp; gentle brush-out</li>
+              <li>Nail trim &amp; buffing</li>
+              <li>Ear cleansing &amp; spritz</li>
+            </ul>
+            <button type="button" class="btn-outline book-service-btn" data-service="The Refresh Bath ($48)">
+              Reserve Refresh Bath
+            </button>
+          </article>
+
+          <article class="service-card service-featured">
+            <div class="service-badge">Most Popular</div>
+            <div class="service-top">
+              <span class="service-duration">90 mins</span>
+              <h3>Signature Full Spa</h3>
+              <p class="service-price">From $82</p>
+            </div>
+            <ul class="service-list">
+              <li>Everything in The Refresh Bath</li>
+              <li>Breed-specific scissor styling &amp; tidy</li>
+              <li>Shea butter paw &amp; nose balm</li>
+              <li>Blueberry brightening facial</li>
+            </ul>
+            <button type="button" class="btn-primary book-service-btn" data-service="Signature Full Spa ($82)">
+              Reserve Full Spa
+            </button>
+          </article>
+
+          <article class="service-card">
+            <div class="service-top">
+              <span class="service-duration">35 mins</span>
+              <h3>Puppy's First Intro</h3>
+              <p class="service-price">From $36</p>
+            </div>
+            <ul class="service-list">
+              <li>For pups 12–24 weeks old</li>
+              <li>Tear-free lavender wash &amp; warm towel</li>
+              <li>Positive-reinforcement paw &amp; face trim</li>
+              <li>Take-home brush guide for parents</li>
+            </ul>
+            <button type="button" class="btn-outline book-service-btn" data-service="Puppy's First Intro ($36)">
+              Reserve Puppy Intro
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Happy Tails / Testimonials -->
+    <section class="section testimonials-section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-eyebrow">Community</span>
+            <h2 class="section-title">Loved by neighborhood regulars</h2>
+          </div>
+        </div>
+        <div class="testimonials-grid">
+          <blockquote class="quote-card">
+            <p>“Milo used to tremble at every groomer. Here he literally trots straight to the tub for his oat bath.”</p>
+            <footer>— Claire &amp; Milo (Golden Retriever)</footer>
+          </blockquote>
+          <blockquote class="quote-card">
+            <p>“Switching to their freeze-dried salmon topper cleared up Barnaby’s dry coat in three weeks flat.”</p>
+            <footer>— Devon &amp; Barnaby (French Bulldog)</footer>
+          </blockquote>
+          <blockquote class="quote-card">
+            <p>“The bridle leather leash still looks brand new after two winters of coastal hikes.”</p>
+            <footer>— Priya &amp; Koda (Australian Shepherd)</footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- Visit & Footer -->
+    <footer id="visit" class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <div class="brand">
+            <span class="brand-name">Hearth &amp; Hound</span>
+          </div>
+          <p>
+            214 Maplewood Lane, Suite B<br />
+            Open Tue–Sun · 9:00 AM – 7:00 PM
+          </p>
+          <p class="footer-contact">hello@hearthandhound.shop · (555) 234-8910</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <a href="#story-stage">Interactive Story</a>
+          <a href="#shop">Boutique Shop</a>
+          <a href="#grooming">Grooming Studio</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>Join the Pack</h4>
+          <p class="newsletter-copy">Get seasonal treat drops &amp; nutrition notes.</p>
+          <form id="newsletter-form" class="newsletter-form">
+            <input type="email" required placeholder="you@example.com" aria-label="Email address" />
+            <button type="submit" class="btn-primary">Join</button>
+          </form>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <span>© 2026 Hearth &amp; Hound Pet Boutique. All rights reserved.</span>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Slide-over Shopping Bag Drawer -->
+  <aside id="cart-drawer" class="drawer" aria-hidden="true" aria-label="Shopping Bag">
+    <div class="drawer-backdrop" id="cart-backdrop"></div>
+    <div class="drawer-panel">
+      <div class="drawer-head">
+        <h3>Your Bag</h3>
+        <button type="button" class="icon-close" id="close-cart-btn" aria-label="Close bag">✕</button>
+      </div>
+      <div id="cart-items" class="cart-items"></div>
+      <div class="drawer-foot">
+        <div class="cart-total-row">
+          <span>Subtotal</span>
+          <strong id="cart-subtotal">$0.00</strong>
+        </div>
+        <button type="button" class="btn-primary btn-full" id="checkout-btn">Complete Order</button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Grooming Booking Modal -->
+  <div id="booking-modal" class="modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="booking-title">
+    <div class="modal-backdrop" id="booking-backdrop"></div>
+    <div class="modal-card">
+      <div class="drawer-head">
+        <h3 id="booking-title">Book a Spa Appointment</h3>
+        <button type="button" class="icon-close" id="close-booking-btn" aria-label="Close modal">✕</button>
+      </div>
+      <form id="booking-form" class="booking-form">
+        <label>
+          <span>Pet's Name &amp; Breed</span>
+          <input type="text" required placeholder="e.g., Barnaby, Golden Retriever" id="booking-pet" />
+        </label>
+        <label>
+          <span>Service</span>
+          <select id="booking-service">
+            <option value="The Refresh Bath ($48)">The Refresh Bath ($48)</option>
+            <option value="Signature Full Spa ($82)">Signature Full Spa ($82)</option>
+            <option value="Puppy's First Intro ($36)">Puppy's First Intro ($36)</option>
+          </select>
+        </label>
+        <label>
+          <span>Preferred Date</span>
+          <input type="date" required id="booking-date" />
+        </label>
+        <label>
+          <span>Your Email</span>
+          <input type="email" required placeholder="you@example.com" id="booking-email" />
+        </label>
+        <button type="submit" class="btn-primary btn-full">Request Appointment</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
